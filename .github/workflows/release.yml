@@ -1,7 +1,7 @@
 name: Release
 on:
-  push:
-    tags: ["v*"]
+  release:
+    types: [published]
 permissions:
   contents: write
 jobs:
@@ -15,9 +15,7 @@ jobs:
           mkdir -p dist/mi-marca
           rsync -a --exclude '.git' --exclude '.github' --exclude 'dist' --exclude 'CHANGELOG.md' ./ dist/mi-marca/
           cd dist && zip -qr brand-brain-kit.zip mi-marca
-      - name: Publish the release
+      - name: Attach it to the release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          notes=$(awk '/^## /{n++} n==1' CHANGELOG.md)
-          gh release create "$GITHUB_REF_NAME" dist/brand-brain-kit.zip --title "Brand brain $GITHUB_REF_NAME" --notes "$notes"
+        run: gh release upload "${{ github.event.release.tag_name }}" dist/brand-brain-kit.zip --clobber
