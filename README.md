@@ -11,14 +11,14 @@ Hecho por [Made by Wacho](https://madebywacho.com). La guía paso a paso viene e
 1. **Llévate tu copia.**
    - Con GitHub: botón **Use this template**, y crea tu repositorio como **privado**. Tu ficha va a tener tu dirección, tus precios y tus teléfonos. No hagas fork: un fork de este repositorio es público.
    - Sin GitHub: descarga el zip de la [última versión](https://github.com/Waaaachoo/brand-brain/releases/latest) y descomprímelo. Trae la guía en PDF y tu sistema en `mi-marca/`.
-2. **Ponle el nombre de tu marca** a la carpeta y cambia `[nombre de tu marca]` en `AGENTS.md`.
-3. **Conéctala a tu agente.** Un Proyecto de Claude, Cowork o ChatGPT con esta carpeta, o el repositorio si trabajas en equipo. Conecta la carpeta, no subas copias: con copias, tu marca queda en dos lugares y una se desactualiza.
+2. **Ponle el nombre de tu marca** al sistema y cambia `[nombre de tu marca]` en `AGENTS.md`.
+3. **Conéctalo a tu agente.** Un Proyecto de Claude, Cowork o ChatGPT con este sistema, o el repositorio si trabajas en equipo. Conecta el sistema, no subas copias: con copias, tu marca queda en dos lugares y una se desactualiza.
 4. **En las instrucciones del Proyecto escribe:** “Lee AGENTS.md antes de cada pedido.”
 5. **Sigue la guía,** un chat por paso, siempre en el mismo Proyecto. O sube `guia-brand-brain.pdf` a tu agente y pídele a tu agente que te acompañe paso a paso.
 
 ## Qué hay adentro
 
-| Archivo o carpeta | Para qué |
+| Archivo o sección | Para qué |
 |---|---|
 | `AGENTS.md` | Las reglas de la casa. Tu agente lo lee primero. |
 | `marca.md` | Tu marca en pocas líneas: en una frase, para quién, cómo hablas, qué nunca. |

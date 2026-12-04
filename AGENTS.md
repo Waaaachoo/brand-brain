@@ -1,8 +1,8 @@
 # Lee esto primero
 
-Kit Brand brain v1.1.0 · github.com/Waaaachoo/brand-brain
+Kit Brand brain v1.2.0 · github.com/Waaaachoo/brand-brain
 
-Esta carpeta es la marca de [nombre de tu marca]. Si algo en otra parte (una web vieja, un PDF, un chat anterior) dice distinto, gana esta carpeta.
+Este sistema es la marca de [nombre de tu marca]. Si algo en otra parte (una web vieja, un PDF, un chat anterior) dice distinto, gana este sistema.
 
 ## Orden de lectura
 
@@ -39,7 +39,7 @@ Cuando escribas una regla nueva en cualquier archivo, ponle estado y zona en una
 
 ## Cuando aprendas algo
 
-Si notas algo nuevo de la marca mientras trabajamos, no cambies los archivos. Escribe una nota en `inbox/` con la fecha, la regla propuesta, de dónde salió y por qué importa. Si la apruebo, pásala a su carpeta y anótala en `log/decisiones.md` con la fecha. Si te corrijo lo mismo tres veces, propónla como regla.
+Si notas algo nuevo de la marca mientras trabajamos, no cambies los archivos. Escribe una nota en `inbox/` con la fecha, la regla propuesta, de dónde salió y por qué importa. Si la apruebo, pásala a su lugar y anótala en `log/decisiones.md` con la fecha. Si te corrijo lo mismo tres veces, propónla como regla.
 
 ## Antes de entregar
 

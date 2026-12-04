@@ -1,5 +1,9 @@
 # Cambios
 
+## v1.2.0 · 4 de diciembre de 2026
+
+- La guía y el kit hablan de tu marca como un sistema, no como una carpeta. Mismos pasos y mismos archivos.
+
 ## v1.1.0 · 4 de diciembre de 2026
 
 - La guía viene con el kit: `guia-brand-brain.pdf` en el repositorio, y el zip de cada versión trae la guía y el sistema (`mi-marca/`) en una sola descarga.
