@@ -1,5 +1,9 @@
 # Cambios
 
+## v1.1.0 · 4 de diciembre de 2026
+
+- La guía viene con el kit: `guia-brand-brain.pdf` en el repositorio, y el zip de cada versión trae la guía y el sistema (`mi-marca/`) en una sola descarga.
+
 ## v1.0.0 · 3 de diciembre de 2026
 
 Primera versión pública.

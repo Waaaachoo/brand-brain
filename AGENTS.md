@@ -1,6 +1,6 @@
 # Lee esto primero
 
-Kit Brand brain v1.0.0 · github.com/Waaaachoo/brand-brain
+Kit Brand brain v1.1.0 · github.com/Waaaachoo/brand-brain
 
 Esta carpeta es la marca de [nombre de tu marca]. Si algo en otra parte (una web vieja, un PDF, un chat anterior) dice distinto, gana esta carpeta.
 

@@ -1,20 +1,20 @@
 # Brand brain
 
-La carpeta de tu marca, para que tu equipo y tu IA trabajen con la misma fuente.
+El sistema de tu marca, para que tu equipo y tu IA trabajen con la misma fuente.
 
-Tu marca deja de ser un PDF que nadie abre y pasa a ser una carpeta de archivos de texto: quién eres, tus datos, tus reglas, tu voz y cómo se hace cada pieza. Tu agente la lee antes de cada pedido, no inventa tus horarios ni tus precios, y lo nuevo que aprende espera tu visto bueno.
+Tu marca deja de ser un PDF que nadie abre y pasa a ser un sistema de archivos de texto: quién eres, tus datos, tus reglas, tu voz y cómo se hace cada pieza. Tu agente la lee antes de cada pedido, no inventa tus horarios ni tus precios, y lo nuevo que aprende espera tu visto bueno.
 
-Hecho por [Made by Wacho](https://madebywacho.com). La guía paso a paso está en [madebywacho.com/lab/brand-brain](https://madebywacho.com/lab/brand-brain).
+Hecho por [Made by Wacho](https://madebywacho.com). La guía paso a paso viene en este repositorio (`guia-brand-brain.pdf`) y en el zip de cada versión. Más en [madebywacho.com/lab/brand-brain](https://madebywacho.com/lab/brand-brain).
 
 ## Cómo empezar
 
 1. **Llévate tu copia.**
    - Con GitHub: botón **Use this template**, y crea tu repositorio como **privado**. Tu ficha va a tener tu dirección, tus precios y tus teléfonos. No hagas fork: un fork de este repositorio es público.
-   - Sin GitHub: descarga el zip de la [última versión](https://github.com/Waaaachoo/brand-brain/releases/latest) y descomprímelo.
+   - Sin GitHub: descarga el zip de la [última versión](https://github.com/Waaaachoo/brand-brain/releases/latest) y descomprímelo. Trae la guía en PDF y tu sistema en `mi-marca/`.
 2. **Ponle el nombre de tu marca** a la carpeta y cambia `[nombre de tu marca]` en `AGENTS.md`.
 3. **Conéctala a tu agente.** Un Proyecto de Claude, Cowork o ChatGPT con esta carpeta, o el repositorio si trabajas en equipo. Conecta la carpeta, no subas copias: con copias, tu marca queda en dos lugares y una se desactualiza.
 4. **En las instrucciones del Proyecto escribe:** “Lee AGENTS.md antes de cada pedido.”
-5. **Sigue la guía,** un chat por paso, siempre en el mismo Proyecto. O sube la guía en PDF y pídele a tu agente que te acompañe paso a paso.
+5. **Sigue la guía,** un chat por paso, siempre en el mismo Proyecto. O sube `guia-brand-brain.pdf` a tu agente y pídele a tu agente que te acompañe paso a paso.
 
 ## Qué hay adentro
 
