@@ -1,5 +1,7 @@
 # Identidad
 
+Lo que casi no cambia. Lo que se mueve y se explora está en `identity/lenguaje.md`.
+
 ## Color
 > Nombre, código y para qué se usa.
 

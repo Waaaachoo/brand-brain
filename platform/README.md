@@ -1,1 +1,1 @@
-Reglas generales que no son de voz ni de identidad, y tu posición frente a la competencia. Cada regla con estado y zona.
+El porqué de la marca. `negocio.md` dice qué busca el negocio, `estrategia.md` dice qué lugar quiere ocupar la marca y `voz.md` dice cómo habla. Otras reglas generales van en `estrategia.md`. Cada regla con estado y zona.

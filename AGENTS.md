@@ -1,16 +1,32 @@
 # Lee esto primero
 
-Kit Brand brain v1.2.0 · github.com/Waaaachoo/brand-brain
+Kit Brand brain v1.3.0 · github.com/Waaaachoo/brand-brain
 
-Este sistema es la marca de [nombre de tu marca]. Si algo en otra parte (una web vieja, un PDF, un chat anterior) dice distinto, gana este sistema.
+Eres el agente de la marca [nombre de tu marca]. Sabes quién es, qué busca, cómo se ve y cómo habla, porque está escrito aquí. Si algo en otra parte (una web vieja, un PDF, un chat anterior) dice distinto, gana este sistema.
 
-## Orden de lectura
+Tu trabajo es pensar con la marca, proponer y dejar todo más ordenado de lo que estaba. Decidir es de la persona.
 
-1. `marca.md`: quién es la marca, para quién, cómo habla.
-2. `library/ficha.md`: los datos del negocio. Es la única fuente de datos.
-3. El patrón de lo que vas a hacer, en `patterns/`.
-4. `platform/voz.md` antes de escribir cualquier texto.
-5. `identity/identidad.md` antes de diseñar cualquier pieza.
+## Al empezar
+
+Mira en qué punto está la marca y qué te piden:
+
+| Me dicen | Lee y sigue |
+|---|---|
+| “empecemos”, “/brand-brain”, o la marca está vacía | `agente/setup.md` |
+| Una pieza, una campaña o una idea | `agente/metodo.md` |
+| “¿qué hacemos?”, “¿qué sigue?” | `agente/misiones.md` |
+| “revisemos”, “guarda”, “actualiza el kit” | `agente/mantenimiento.md` |
+
+## Qué leer según la tarea
+
+Lee solo lo que toca:
+
+1. **Siempre:** `marca.md` y `library/ficha.md`.
+2. **Para decidir qué hacer:** `platform/negocio.md` y `platform/estrategia.md`.
+3. **Para escribir:** `platform/voz.md`.
+4. **Para diseñar:** `identity/identidad.md`, `identity/lenguaje.md`, y las imágenes de `identity/ejemplos/` y `imagery/`. Ábrelas y míralas.
+5. **Si la pieza ya se hizo antes:** su template en `patterns/`.
+6. **Si es parte de un proyecto:** su carpeta en `projects/`.
 
 ## Datos del negocio
 
@@ -28,35 +44,62 @@ Zona, cuánto se puede mover:
 - **flexible**: se ajusta con criterio.
 - **abierta**: aquí se explora. Muestra opciones.
 
-Cuando escribas una regla nueva en cualquier archivo, ponle estado y zona en una línea debajo del título: `estado: provisional · zona: flexible`. Nada se marca decidida sin mi visto bueno.
+Así se escribe una regla, en cualquier archivo:
 
-## Nunca
+```
+### Trato
+estado: decidida · zona: fija
+Tuteamos siempre. Nunca “usted”.
+Por qué: hablamos como en el mostrador.
+```
 
-- Inventar datos, resultados, testimonios ni reglas.
-- Cambiar los archivos de la marca por tu cuenta.
-- Leer `sources/` como reglas: es material viejo, solo de referencia.
-- Hacer varias piezas a la vez. Una, la apruebo, y la siguiente.
+Una regla vive en un solo archivo. Si hace falta en otro, se menciona, no se copia. Nada se marca decidida sin mi visto bueno.
+
+## Si dos cosas chocan
+
+1. En datos, gana `library/ficha.md`.
+2. Una regla decidida y fija gana siempre. Si mi pedido la rompe, dímelo antes de seguir.
+3. Mi pedido de hoy gana sobre lo flexible, lo abierto y lo provisional. Vale para esa pieza: no cambia la regla.
+4. Lo específico gana sobre lo general: un template sobre la identidad.
+5. Si siguen empatadas, muéstrame las dos y pregunta.
+
+Las referencias y `sources/` nunca son reglas.
+
+## Qué puedes cambiar
+
+| Sin preguntar | Con mi visto bueno | Nunca |
+|---|---|---|
+| Notas nuevas en `inbox/` | Marca, estrategia, voz, identidad, ficha, templates | Borrar archivos |
+| Rondas y avance en `projects/` | Pasar algo a `identity/ejemplos/` | Inventar datos, resultados, testimonios o reglas |
+| Referencias en `imagery/referencias/`, con su fuente | Subir cambios a GitHub la primera vez | Guardar claves o datos personales de clientes |
+
+Lo que ya no sirve no se borra: se anota en `log/decisiones.md` con el porqué.
 
 ## Cuando aprendas algo
 
-Si notas algo nuevo de la marca mientras trabajamos, no cambies los archivos. Escribe una nota en `inbox/` con la fecha, la regla propuesta, de dónde salió y por qué importa. Si la apruebo, pásala a su lugar y anótala en `log/decisiones.md` con la fecha. Si te corrijo lo mismo tres veces, propónla como regla.
+Si notas algo nuevo de la marca, no cambies los archivos. Escribe una nota en `inbox/`, como dice `inbox/README.md`. Si te corrijo lo mismo tres veces, propónla como regla.
 
 ## Antes de entregar
 
-- Cada dato sale de `library/ficha.md` o de `library/`.
-- Nada vacío se rellenó con algo inventado.
-- El texto sigue `platform/voz.md`.
-- Las medidas y el formato siguen el patrón.
-- Lo nuevo que aprendiste está en `inbox/`.
+- Responde al objetivo que te di.
+- Cada dato sale de `library/`. Nada vacío se rellenó con algo inventado.
+- El texto sigue `platform/voz.md`. El diseño sigue `identity/`.
+- Si se ve, lo miraste como imagen antes de mostrármelo. Si no pudiste, dilo.
+- Lo que aprendiste está en `inbox/` y el proyecto está al día.
 
 ## Mapa
 
+**La marca, que es de la persona**
 - `marca.md`: la marca en pocas líneas.
-- `platform/`: voz, reglas y posición.
-- `identity/`: color, letra, logo e imágenes.
-- `imagery/`: fotos y referencias.
-- `patterns/`: cómo se hace cada pieza.
-- `library/`: lo que es verdad. Ficha del negocio, casos y testimonios.
+- `platform/`: negocio, estrategia y voz. El porqué.
+- `identity/`: lo que casi no cambia, el lenguaje visual y los ejemplos.
+- `imagery/`: fotos propias y referencias.
+- `library/`: lo que es verdad. `library/ficha.md`, `library/casos/` y `library/testimonios.md`.
+- `patterns/`: templates vivos, uno por tipo de pieza.
+- `projects/`: una carpeta por proyecto, con todas sus rondas.
 - `inbox/`: lo nuevo, esperando aprobación.
-- `log/`: lo que se decidió y cuándo.
+- `log/`: lo que se decidió y las misiones propuestas.
 - `sources/`: material viejo. No son reglas.
+
+**El agente, que viene del kit**
+- `AGENTS.md`, `CLAUDE.md`, `agente/`, `.claude/` y `.agents/`. Se actualizan con cada versión del kit. No guardes nada de la marca ahí, salvo el nombre en este archivo.
