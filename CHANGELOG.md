@@ -1,5 +1,13 @@
 # Cambios
 
+## v1.3.1 · 23 de diciembre de 2026
+
+La guía es nueva. El sistema no cambia.
+
+- **Más corta:** 12 páginas en vez de 15. Los mismos ocho pasos, cada uno con su prompt.
+- **Al día con la v1.3:** los prompts usan `/brand-brain` y dicen en qué archivo queda cada cosa.
+- **Ejemplos reales:** piezas de Anis Pan, Apetí, Momo y Herencia Costera.
+
 ## v1.3.0
 
 El sistema pasa de guardar tu marca a trabajar con ella.
